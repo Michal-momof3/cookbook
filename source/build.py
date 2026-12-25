@@ -69,6 +69,7 @@ def page(title, body, up="", desc="", image=""):
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noimageindex">
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}"><meta property="og:title" content="{e(title)}">{og}
 <meta name="theme-color" content="#445f4c">
