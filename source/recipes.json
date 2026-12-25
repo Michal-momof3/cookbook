@@ -4523,12 +4523,12 @@
     {
      "name": "Bars",
      "items": [
-      "1 jar (28 oz) natural peanut butter",
-      "2⅓ cups (795g) honey",
-      "8 cups rolled oats",
-      "1 bag (10 oz) Hu chocolate chips",
-      "1½ tsp salt",
-      "1½ Tbsp vanilla extract"
+      "1 jar (28 oz / 794 g) natural peanut butter",
+      "2⅓ cups (795 g) honey",
+      "8 cups (~720 g) rolled oats",
+      "1 bag (10 oz / 283 g) Hu chocolate chips",
+      "1½ tsp (~9 g) salt",
+      "1½ Tbsp (~20 g) vanilla extract"
      ]
     }
    ],
@@ -6975,22 +6975,22 @@
    "title": "Vanilla Cupcakes",
    "section": "Baked Goods – Pareve",
    "kosher": "Pareve",
-   "yield": "12 cupcakes (or 1 eight-inch round / 8×8-inch square cake)",
+   "yield": "12 cupcakes, or one 8-inch round or 8×8-inch cake",
    "prep": "~10 min",
-   "cook": "18 min (cupcakes) / ~25–30 min (cake)",
+   "cook": "18 min (cupcakes) or ~25–30 min (cake)",
    "ingredient_groups": [
     {
      "name": "Cupcakes / Cake",
      "items": [
-      "2 cups spelt flour (or for gluten-free: 2 cups blanched almond flour + ¼ cup coconut flour)",
+      "2 cups spelt flour (for gluten-free: 2 cups blanched almond flour + ¼ cup coconut flour)",
       "½ cup coconut sugar",
       "1 tsp baking soda",
       "½ tsp baking powder",
       "¼ tsp salt",
       "3 large eggs (room temperature)",
       "½ cup unsweetened applesauce",
-      "½ cup avocado oil (110 g) — or melted refined coconut oil (110 g)",
-      "½ cup unsweetened almond milk (plus a splash more if batter feels stiff)",
+      "⅓ cup (75 g) avocado oil or melted coconut oil",
+      "⅓ cup unsweetened almond milk (plus a splash more if the batter is stiff)",
       "3 tsp pure vanilla extract",
       "1 tsp apple cider vinegar or lemon juice"
      ]
@@ -7022,8 +7022,343 @@
     "fridge": "~5 days airtight",
     "freezer": "~2 months"
    },
-   "tip": "Batter can be baked either as 12 cupcakes (350°F, 18 min) or as a single-layer 8-inch round or 8×8-inch square cake (350°F, ~25–30 min). Great plain or folded with dye-free sprinkles or Hu chocolate chips.",
+   "tip": "Want a bigger cake? See Coffee Crumb Cake, which doubles this batter for a 9×13 and adds a cinnamon crumb topping.",
    "source": "@claudiaalexishealth (adapted with spelt flour & avocado oil)",
+   "added": "2026-12-25"
+  },
+  {
+   "id": "coffee-crumb-cake",
+   "title": "Coffee Crumb Cake",
+   "section": "Baked Goods – Pareve",
+   "kosher": "Pareve",
+   "yield": "One 9×13 cake (~15–20 squares)",
+   "prep": "~20 min",
+   "cook": "45–50 min at 350°F",
+   "ingredient_groups": [
+    {
+     "name": "Cake (double Vanilla Cupcakes batter)",
+     "items": [
+      "4 cups spelt flour",
+      "1 cup coconut sugar",
+      "2 tsp baking soda",
+      "1 tsp baking powder",
+      "½ tsp salt",
+      "6 large eggs (room temperature)",
+      "1 cup unsweetened applesauce",
+      "⅔ cup (145 g) avocado oil or melted coconut oil",
+      "⅔ cup unsweetened almond milk (plus a splash more if the batter is stiff)",
+      "2 Tbsp pure vanilla extract",
+      "2 tsp apple cider vinegar or lemon juice"
+     ]
+    },
+    {
+     "name": "Cinnamon crumbs",
+     "items": [
+      "1¼ cups spelt flour",
+      "1 cup coconut sugar",
+      "2 Tbsp cinnamon",
+      "~⅓–½ cup (75–110 g) avocado oil",
+      "~½ Tbsp vanilla extract"
+     ]
+    }
+   ],
+   "directions": [
+    "Preheat the oven to 350°F. Line a 9×13 pan with parchment or grease it.",
+    "In a large bowl, whisk the spelt flour, coconut sugar, baking soda, baking powder and salt.",
+    "In another bowl, whisk the eggs, applesauce, oil, almond milk, vanilla and vinegar.",
+    "Fold the wet ingredients into the dry until just combined. The batter should be thick but scoopable. Spread it in the pan.",
+    "Crumbs: stir the flour, coconut sugar and cinnamon together. Add the vanilla, then the oil a little at a time, stopping once the mixture clumps into crumbs.",
+    "Sprinkle the crumbs evenly over the batter.",
+    "Bake 45–50 minutes, until a toothpick in the center comes out clean. Cover loosely with foil if the top is getting too dark.",
+    "Cool in the pan before cutting."
+   ],
+   "swaps": [],
+   "freezer": {
+    "rating": "Yes",
+    "how": "~Cool completely, cut into squares and freeze in an airtight container with parchment between the layers.",
+    "thaw": "~Thaw on the counter ~1 hour."
+   },
+   "storage": {
+    "room": "~2–3 days, airtight",
+    "fridge": "~5 days, airtight",
+    "freezer": "~2 months"
+   },
+   "tip": "",
+   "source": "Michal's recipe",
+   "added": "2026-12-25"
+  },
+  {
+   "id": "sourdough-crackers",
+   "title": "Sourdough Crackers",
+   "section": "Snacks",
+   "kosher": "Pareve",
+   "yield": "~60 crackers (serves 6)",
+   "prep": "~20 min + 30 min rest",
+   "cook": "~20 min at 350°F + 10 min to crisp",
+   "ingredient_groups": [
+    {
+     "name": "Dough",
+     "items": [
+      "240 g sourdough discard (unfed, 100% hydration)",
+      "125 g organic unbleached all-purpose flour, plus more for dusting",
+      "40 g (3 Tbsp) olive oil",
+      "¾ tsp fine sea salt"
+     ]
+    },
+    {
+     "name": "Herb variation",
+     "items": [
+      "1 tsp dried thyme",
+      "1 tsp dried rosemary, finely crushed",
+      "½ tsp garlic powder",
+      "14 g (1 Tbsp) olive oil, for brushing",
+      "1 tsp flaky sea salt, for topping"
+     ]
+    },
+    {
+     "name": "Cinnamon sugar variation",
+     "items": [
+      "14 g (1 Tbsp) olive or avocado oil, for brushing",
+      "~2 Tbsp (~24 g) coconut sugar",
+      "~1 tsp cinnamon"
+     ]
+    }
+   ],
+   "directions": [
+    "Mix the discard, flour, olive oil and fine sea salt into a soft, slightly tacky dough. HERB: add the thyme, rosemary and garlic powder now. CINNAMON SUGAR: leave the spices out. Knead in the bowl for 1 minute.",
+    "Cover and rest 30 minutes so it rolls out more easily.",
+    "Preheat the oven to 350°F with a rack in the middle.",
+    "Divide the dough in 2. Roll each half between two lightly floured sheets of parchment until paper-thin, about 1/16 inch. Peel off the top sheet and slide the bottom one onto a baking sheet.",
+    "Brush with the oil. HERB: sprinkle with the flaky salt. CINNAMON SUGAR: mix the coconut sugar and cinnamon and sprinkle over. Press the topping in gently.",
+    "Cut into 1½–2 inch squares with a pizza cutter or knife. Prick each one with a fork if you like.",
+    "Bake ~20 minutes, turning the pan halfway, until golden and mostly crisp. Take out the edge pieces early if they brown first. Watch the cinnamon sugar ones, since sugar browns faster.",
+    "Turn the oven off and leave the crackers inside with the door cracked open for 10 minutes. Cool completely on the pan; they crisp more as they cool."
+   ],
+   "swaps": [
+    "All-purpose flour → organic unbleached all-purpose."
+   ],
+   "freezer": {
+    "rating": "Yes",
+    "how": "~Freeze cooled crackers in an airtight container.",
+    "thaw": "~Thaw on the counter, then re-crisp at 300°F for 5 minutes."
+   },
+   "storage": {
+    "room": "Up to 5 days, airtight",
+    "fridge": "Not needed",
+    "freezer": "~2 months"
+   },
+   "tip": "If they soften, re-crisp in a 300°F oven for 5 minutes. For another savory version, swap the herbs for oregano, za'atar or everything seasoning.",
+   "source": "",
+   "added": "2026-12-25"
+  },
+  {
+   "id": "spelt-sourdough-chocolate-babka",
+   "title": "Spelt Sourdough Chocolate Babka",
+   "section": "Baked Goods – Pareve",
+   "kosher": "Pareve",
+   "yield": "1 large loaf (9×5 pan), ~12 slices",
+   "prep": "~40 min hands-on (plus 8–12 hr rise, ~30–60 min chill, 3–5 hr proof)",
+   "cook": "30–35 min at 350°F",
+   "ingredient_groups": [
+    {
+     "name": "Dough",
+     "items": [
+      "½ cup (100 g) active, bubbly sourdough starter (fed 4–8 hours before)",
+      "2¾ cups (340 g) spelt flour, plus more for dusting",
+      "2 eggs, room temperature",
+      "⅓ cup (80 g) unsweetened cashew milk, lukewarm",
+      "¼ cup (55 g) extra virgin olive oil",
+      "¼ cup (40 g) coconut sugar",
+      "1 tsp psyllium husk powder",
+      "1 tsp sea salt"
+     ]
+    },
+    {
+     "name": "Chocolate filling",
+     "items": [
+      "¼ cup unsweetened cocoa powder",
+      "⅓ cup coconut sugar (adjust to taste)",
+      "2 Tbsp (25g) melted coconut oil",
+      "1 tsp vanilla extract",
+      "1–2 Tbsp water or unsweetened almond milk, as needed",
+      "½ tsp cinnamon (optional, but delicious)",
+      "Pinch of salt"
+     ]
+    }
+   ],
+   "directions": [
+    "In a large bowl, mix the starter, eggs, milk, oil and coconut sugar. Add the flour, psyllium and salt and mix to a shaggy dough. Rest 30 minutes.",
+    "Knead 5–6 minutes by hand (or 4 minutes in a stand mixer) until smooth and slightly tacky. Spelt overworks easily, so stop once it's smooth.",
+    "Cover and let rise at room temperature 8–12 hours, until about doubled.",
+    "Chill the risen dough in the fridge ~30–60 minutes, so it's firm enough to roll and cut cleanly.",
+    "Make the filling: mix the cocoa, coconut sugar, cinnamon and salt. Add the melted coconut oil and vanilla, then water or almond milk 1 teaspoon at a time, until you have a thick, spreadable paste.",
+    "Line a 9×5 loaf pan with parchment. On a floured surface, roll the dough into a ~12×16-inch rectangle. Spread the filling over it, leaving a ½-inch border.",
+    "Roll up tightly from the long side. Cut the log in half lengthwise and turn the layers to face up. Twist the halves over each other and tuck into the pan.",
+    "Cover and proof 3–5 hours in a warm spot, until puffy and about 1 inch above the rim.",
+    "Bake at 350°F for 30–35 minutes, until the center reads ~190°F. Tent with foil if it browns too fast.",
+    "Cool in the pan 15 minutes, then lift out and cool fully before slicing."
+   ],
+   "swaps": [],
+   "freezer": {
+    "rating": "Yes",
+    "how": "Wrap tightly, whole or sliced.",
+    "thaw": "Thaw on the counter, or warm slices at 300°F for 8 minutes."
+   },
+   "storage": {
+    "room": "~3 days, wrapped well",
+    "fridge": "~5 days, wrapped well; warm before eating",
+    "freezer": "~3 months"
+   },
+   "tip": "",
+   "source": "Inspired by Soul Pod Bakery",
+   "added": "2026-12-25"
+  },
+  {
+   "id": "pareve-fettuccine-alfredo",
+   "title": "Pareve Fettuccine Alfredo",
+   "section": "Sides & Salads",
+   "kosher": "Pareve",
+   "yield": "~4–6 servings",
+   "prep": "~5 min",
+   "cook": "~20 min",
+   "ingredient_groups": [
+    {
+     "name": "",
+     "items": [
+      "1 lb whole wheat fettuccine, cooked",
+      "2 Tbsp (25 g) olive oil",
+      "4 cloves garlic, crushed",
+      "¼ cup spelt or organic unbleached all-purpose flour",
+      "3 cups unsweetened oat milk (no seed oils)",
+      "2 tsp kosher salt",
+      "3 Tbsp nutritional yeast",
+      "½ tsp black pepper",
+      "Pinch of red pepper flakes",
+      "Parsley flakes, for the top"
+     ]
+    }
+   ],
+   "directions": [
+    "Cook the fettuccine and drain it.",
+    "Warm the oil in a saucepan over medium heat. Sauté the garlic about 30 seconds.",
+    "Stir in the flour until it's all absorbed and looks crumbly.",
+    "Pour in the oat milk slowly, stirring the whole time, until the sauce thickens.",
+    "Stir in the salt, nutritional yeast, black pepper and red pepper flakes.",
+    "Toss the fettuccine in the sauce until coated. Top with parsley flakes."
+   ],
+   "swaps": [
+    "Oil → olive oil.",
+    "Flour → spelt or organic unbleached.",
+    "Fettuccine → whole wheat.",
+    "Oat milk: many brands add canola or sunflower oil or sugar, so check the label."
+   ],
+   "freezer": {
+    "rating": "Not great",
+    "how": "~The sauce can separate and the pasta gets soft. Best made fresh.",
+    "thaw": "—"
+   },
+   "storage": {
+    "room": "No more than 2 hours",
+    "fridge": "~3–4 days, covered",
+    "freezer": "Not recommended"
+   },
+   "tip": "The sauce thickens as it sits. Loosen it with a splash of oat milk when you reheat it.",
+   "source": "Adapted from Faigy Reiner",
+   "added": "2026-12-25"
+  },
+  {
+   "id": "sweet-potato-mash",
+   "title": "Sweet Potato Mash",
+   "section": "Sides & Salads",
+   "kosher": "Pareve",
+   "yield": "~6 servings",
+   "prep": "~10 min",
+   "cook": "~20–25 min",
+   "ingredient_groups": [
+    {
+     "name": "",
+     "items": [
+      "3 lb sweet potatoes, peeled and cubed",
+      "Water, to cover",
+      "¼–½ cup unsweetened almond milk (or other nondairy milk)",
+      "1–3 Tbsp (20–60 g) pure maple syrup, to taste",
+      "1 tsp pure vanilla extract (optional)",
+      "¾–1 tsp kosher salt"
+     ]
+    }
+   ],
+   "directions": [
+    "Put the sweet potatoes in a large pot and cover with water. Bring to a boil, then lower to medium-low and cook until fork-tender, ~15–20 minutes. Drain.",
+    "Put them back in the warm pot. Add the almond milk, maple syrup, vanilla (if using) and salt.",
+    "Blend with a hand blender, or mash with a potato masher. Add more milk for a thinner, creamier mash."
+   ],
+   "swaps": [],
+   "freezer": {
+    "rating": "Yes",
+    "how": "~Cool, then freeze in an airtight container.",
+    "thaw": "~Thaw overnight in the fridge. Reheat covered with a splash of almond milk, stirring."
+   },
+   "storage": {
+    "room": "No more than 2 hours",
+    "fridge": "~3–5 days, covered",
+    "freezer": "~3 months"
+   },
+   "tip": "",
+   "source": "Adapted from a cookbook page",
+   "added": "2026-12-25"
+  },
+  {
+   "id": "slow-baked-steak-and-potatoes",
+   "title": "Slow-Baked Steak and Potatoes",
+   "section": "Meat",
+   "kosher": "Meat",
+   "yield": "~2–4 servings (9×13 pan)",
+   "prep": "~10 min",
+   "cook": "2 hours at 350°F, then as long as you have at 250–275°F",
+   "ingredient_groups": [
+    {
+     "name": "",
+     "items": [
+      "2 rib steaks",
+      "2 potatoes, sliced into wedges",
+      "Salt and pepper",
+      "Garlic (fresh minced or powder)",
+      "Olive oil"
+     ]
+    },
+    {
+     "name": "To drizzle",
+     "items": [
+      "Ketchup (no sugar added)",
+      "BBQ sauce (no refined sugar)",
+      "Hot sauce (Tabasco Original or Frank's RedHot Original)"
+     ]
+    }
+   ],
+   "directions": [
+    "Preheat the oven to 350°F.",
+    "Place the steaks and potato wedges in a 9×13 pan. Season with salt, pepper and garlic and drizzle with oil.",
+    "Drizzle ketchup, BBQ sauce and hot sauce over everything.",
+    "~Cover tightly and bake at 350°F for 2 hours.",
+    "Lower the oven to 250–275°F and keep baking for as long as you have. The longer, the better."
+   ],
+   "swaps": [
+    "Ketchup → no sugar added.",
+    "BBQ sauce → no refined sugar.",
+    "Hot sauce → Tabasco Original or Frank's RedHot Original (not the Buffalo Wings version, which has canola oil)."
+   ],
+   "freezer": {
+    "rating": "Yes",
+    "how": "~Cool within 2 hours, then freeze the meat with its juices. The potatoes get soft.",
+    "thaw": "~Thaw overnight in the fridge. Reheat covered at 300°F until hot (165°F)."
+   },
+   "storage": {
+    "room": "No more than 2 hours",
+    "fridge": "3–4 days, covered",
+    "freezer": "~3 months"
+   },
+   "tip": "No amounts were given, so season to taste.",
+   "source": "From a friend",
    "added": "2026-12-25"
   }
  ]
