@@ -4524,23 +4524,28 @@
      "name": "Bars",
      "items": [
       "1 jar (28 oz / 794 g) natural peanut butter",
-      "2⅓ cups (795 g) honey",
+      "2 cups (672 g) honey",
       "8 cups (~720 g) rolled oats",
       "1 bag (10 oz / 283 g) Hu chocolate chips",
       "1½ tsp (~9 g) salt",
       "1½ Tbsp (~20 g) vanilla extract"
      ]
+    },
+    {
+     "name": "Optional",
+     "items": [
+      "100 g vanilla protein powder",
+      "1½ cups hemp, chia and flax seed blend"
+     ]
     }
    ],
    "directions": [
-    "Mix everything together except the oats.",
-    "Add the oats and mix.",
+    "Mix everything together except the oats (and the protein powder and seeds, if using).",
+    "Add the oats, plus the protein powder and seeds if using, and mix.",
     "Press into two 9x13 pans (lined with parchment makes lifting out easier).",
     "Freeze until firm, then slice into bars."
    ],
-   "swaps": [
-    "Already fits the rules as written (Hu chips, honey, regular rolled oats)."
-   ],
+   "swaps": [],
    "freezer": {
     "rating": "Great",
     "how": "Slice, then freeze in a container with parchment between layers.",
@@ -4551,7 +4556,7 @@
     "fridge": "~1 week, airtight",
     "freezer": "~3 months"
    },
-   "tip": "Warm the peanut butter and honey slightly so they mix easily with the oats.",
+   "tip": "Warm the peanut butter and honey slightly so they mix easily with the oats. Whey protein powder (like Qualify) makes these Dairy.",
    "source": "Michal's recipe",
    "added": "2026-11-01"
   },
@@ -7057,8 +7062,8 @@
       "1¼ cups spelt flour",
       "1 cup coconut sugar",
       "2 Tbsp cinnamon",
-      "~⅓–½ cup (75–110 g) avocado oil",
-      "~½ Tbsp vanilla extract"
+      "½ cup (110 g) avocado oil",
+      "½ Tbsp vanilla extract"
      ]
     }
    ],
@@ -7067,7 +7072,7 @@
     "In a large bowl, whisk the spelt flour, coconut sugar, baking soda, baking powder and salt.",
     "In another bowl, whisk the eggs, applesauce, oil, almond milk, vanilla and vinegar.",
     "Fold the wet ingredients into the dry until just combined. The batter should be thick but scoopable. Spread it in the pan.",
-    "Crumbs: stir the flour, coconut sugar and cinnamon together. Add the vanilla, then the oil a little at a time, stopping once the mixture clumps into crumbs.",
+    "Crumbs: mix the flour, coconut sugar, cinnamon, oil and vanilla until crumbly.",
     "Sprinkle the crumbs evenly over the batter.",
     "Bake 45–50 minutes, until a toothpick in the center comes out clean. Cover loosely with foil if the top is getting too dark.",
     "Cool in the pan before cutting."
@@ -7102,36 +7107,28 @@
       "240 g sourdough discard (unfed, 100% hydration)",
       "125 g organic unbleached all-purpose flour, plus more for dusting",
       "40 g (3 Tbsp) olive oil",
+      "1 tsp dried thyme",
+      "1 tsp dried rosemary, finely crushed",
+      "½ tsp garlic powder",
       "¾ tsp fine sea salt"
      ]
     },
     {
-     "name": "Herb variation",
+     "name": "Topping",
      "items": [
-      "1 tsp dried thyme",
-      "1 tsp dried rosemary, finely crushed",
-      "½ tsp garlic powder",
       "14 g (1 Tbsp) olive oil, for brushing",
-      "1 tsp flaky sea salt, for topping"
-     ]
-    },
-    {
-     "name": "Cinnamon sugar variation",
-     "items": [
-      "14 g (1 Tbsp) olive or avocado oil, for brushing",
-      "~2 Tbsp (~24 g) coconut sugar",
-      "~1 tsp cinnamon"
+      "1 tsp flaky sea salt"
      ]
     }
    ],
    "directions": [
-    "Mix the discard, flour, olive oil and fine sea salt into a soft, slightly tacky dough. HERB: add the thyme, rosemary and garlic powder now. CINNAMON SUGAR: leave the spices out. Knead in the bowl for 1 minute.",
+    "Mix the discard, flour, olive oil, thyme, rosemary, garlic powder and fine sea salt into a soft, slightly tacky dough. Knead in the bowl for 1 minute.",
     "Cover and rest 30 minutes so it rolls out more easily.",
     "Preheat the oven to 350°F with a rack in the middle.",
     "Divide the dough in 2. Roll each half between two lightly floured sheets of parchment until paper-thin, about 1/16 inch. Peel off the top sheet and slide the bottom one onto a baking sheet.",
-    "Brush with the oil. HERB: sprinkle with the flaky salt. CINNAMON SUGAR: mix the coconut sugar and cinnamon and sprinkle over. Press the topping in gently.",
+    "Brush with the olive oil, sprinkle with the flaky salt and press it in gently.",
     "Cut into 1½–2 inch squares with a pizza cutter or knife. Prick each one with a fork if you like.",
-    "Bake ~20 minutes, turning the pan halfway, until golden and mostly crisp. Take out the edge pieces early if they brown first. Watch the cinnamon sugar ones, since sugar browns faster.",
+    "Bake ~20 minutes, turning the pan halfway, until golden and mostly crisp. Take out the edge pieces early if they brown first.",
     "Turn the oven off and leave the crackers inside with the door cracked open for 10 minutes. Cool completely on the pan; they crisp more as they cool."
    ],
    "swaps": [
@@ -7147,7 +7144,7 @@
     "fridge": "Not needed",
     "freezer": "~2 months"
    },
-   "tip": "If they soften, re-crisp in a 300°F oven for 5 minutes. For another savory version, swap the herbs for oregano, za'atar or everything seasoning.",
+   "tip": "If they soften, re-crisp in a 300°F oven for 5 minutes. You can swap the herbs for oregano, za'atar or everything seasoning.",
    "source": "",
    "added": "2026-12-25"
   },
