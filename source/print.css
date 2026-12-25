@@ -1,0 +1,59 @@
+@font-face{font-family:"Fraunces";src:url("FONTDIR/FR-Regular.ttf");font-weight:400}
+@font-face{font-family:"Fraunces";src:url("FONTDIR/FR-SemiBold.ttf");font-weight:600}
+@font-face{font-family:"DM Sans";src:url("FONTDIR/DM-Regular.ttf");font-weight:400}
+@font-face{font-family:"DM Sans";src:url("FONTDIR/DM-Medium.ttf");font-weight:500}
+@font-face{font-family:"DM Sans";src:url("FONTDIR/DM-Bold.ttf");font-weight:700}
+@page{size:Letter;margin:0.6in 0.75in 0.7in;background:#f4f5ef;
+  @bottom-center{content:counter(page);font:9pt "DM Sans",sans-serif;color:#8a968d}
+  @top-right{content:string(sec);font:500 7.5pt "DM Sans",sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#6f8f72}}
+@page cover{margin:0;background:#dfe7da;@bottom-center{content:none}@top-right{content:none}}
+@page divider{@bottom-center{content:none}@top-right{content:none}}
+@page front{@top-right{content:none}}
+:root{--ink:#2e3a33;--soft:#6c7a70;--acc:#6f8f72;--deep:#3f5a46;--box:#e6ece2;--line:#d3dccd}
+body{font:9.8pt/1.45 "DM Sans",sans-serif;color:var(--ink);margin:0;font-kerning:none;font-variant-ligatures:none;text-rendering:optimizeSpeed}
+h1,h2,h3,h4{font-family:"Fraunces",serif;font-weight:400;line-height:1.15;margin:0;color:var(--deep)}
+a{color:inherit;text-decoration:none}
+.cover{page:cover;height:11in;position:relative;break-after:page}
+.arch{position:absolute;left:1.25in;right:1.25in;top:1.5in;bottom:0;background:#f4f5ef;border-radius:3in 3in 0 0;text-align:center;padding:2.3in 0.55in 0}
+.arch svg{width:40pt;height:40pt}
+.arch .small{letter-spacing:.28em;text-transform:uppercase;font:500 10pt "DM Sans",sans-serif;color:var(--acc);margin:14pt 0 0}
+.arch h1{font-size:54pt;line-height:1.03;margin:20pt 0 22pt}
+.arch .sub{font-size:13.5pt;color:var(--soft);margin:0 auto;max-width:3.6in}
+.rule-line{width:0.9in;height:2.5pt;border-radius:2pt;background:var(--acc);margin:0 auto}
+.toc{page:front;break-after:page}
+.toc h2{font-size:28pt;text-align:center;margin-bottom:20pt}
+.toc ul{list-style:none;padding:0;margin:0 0.3in}
+.toc li a::after{content:leader(".") target-counter(attr(href),page);color:var(--soft)}
+.toc .tsec{font:500 8.5pt "DM Sans",sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--acc);margin:15pt 0 4pt}
+.toc .tsec a::after{content:none}
+.toc .trec{font-size:11pt;margin:2.5pt 0}
+.badge{display:inline-block;font:500 7pt/1 "DM Sans",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#fff;padding:3.5pt 8pt;border-radius:8pt;background:var(--deep)}
+.badge.meat{background:#9b4a3c}.badge.dairy{background:#4a6f8f}.badge.pareve{background:#3f5a46}
+.divider{page:divider;height:9in;display:flex;flex-direction:column;justify-content:center;text-align:center;break-before:page;break-after:page}
+.divider h2{font-size:40pt;margin:20pt 0}
+.rblock{break-before:page}
+.divider + .rblock{break-before:auto}
+.photo{display:block;width:100%;height:2.35in;object-fit:cover;border-radius:10pt;margin:0 0 10pt}
+.recipe{string-set:sec attr(data-sec)}
+.kicker,.rtitle,.meta{text-align:center}
+.kicker{font:500 8pt "DM Sans",sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--acc);margin:0 0 3pt}
+.rtitle{font-size:22pt;margin:0 0 6pt}
+.meta{font-size:9.5pt;color:var(--soft)}
+.meta span{margin:0 6pt}.meta b{color:var(--ink)}
+.divline{width:0.8in;height:2.5pt;border-radius:2pt;background:var(--acc);margin:10pt auto 2pt}
+.cols{display:flex;gap:22pt;margin-top:2pt}
+.ingredients{flex:0 0 36%}.directions{flex:1}
+.cols h3{font-size:13pt;margin:8pt 0 4pt}
+.ingredients h4{font:500 7.8pt "DM Sans",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--acc);margin:8pt 0 2pt}
+.ingredients ul{padding-left:11pt;margin:0}.ingredients li{margin:2.5pt 0}
+.directions ol{list-style:none;padding:0;margin:0;counter-reset:s}
+.directions li{counter-increment:s;position:relative;padding-left:22pt;margin:0 0 6pt}
+.directions li::before{content:counter(s) ".";position:absolute;left:0;top:0;width:15pt;color:var(--acc);font:700 10pt/1.5 "DM Sans",sans-serif;text-align:right}
+.boxes{display:flex;gap:12pt;margin-top:10pt;break-inside:avoid}
+.box{flex:1;padding:7pt 11pt;font-size:9.4pt;break-inside:avoid;background:var(--box);border-radius:9pt}
+.box h3{font-size:11.5pt;margin:0 0 4pt}.box p{margin:3pt 0}
+.storage dl{margin:0}.storage dt{font-weight:700;margin-top:3pt}.storage dd{margin:0 0 2pt}
+.emo svg{width:11pt;height:11pt;vertical-align:-1.5pt;margin-right:2pt}
+.tip{margin-top:10pt;color:var(--soft);font-size:9.6pt;break-inside:avoid;border:0.7pt solid var(--line);border-radius:8pt;padding:5pt 9pt}
+.tip b{color:var(--deep);margin-right:4pt}
+.source{font-size:8.5pt;color:var(--soft);margin-top:8pt;text-align:center}

@@ -1,0 +1,71 @@
+@font-face{font-family:"Fraunces";src:url("fonts/FR-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Fraunces";src:url("fonts/FR-SemiBold.woff2") format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"DM Sans";src:url("fonts/DM-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"DM Sans";src:url("fonts/DM-Medium.woff2") format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"DM Sans";src:url("fonts/DM-Bold.woff2") format("woff2");font-weight:700;font-display:swap}
+:root{--paper:#f4f5ef;--card:#fbfcf8;--ink:#2e3a33;--soft:#6c7a70;--acc:#6f8f72;--deep:#3f5a46;--sage:#dfe7da;--box:#e6ece2;--line:#dbe2d5;--meat:#9b4a3c;--dairy:#4a6f8f;--pareve:#3f5a46}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:16.5px/1.65 "DM Sans",Helvetica,Arial,sans-serif}
+main{max-width:760px;margin:0 auto;padding:0 20px 40px}
+h1,h2,h3,h4{font-family:"Fraunces",Georgia,serif;font-weight:400;line-height:1.15;color:var(--deep)}
+a{color:var(--deep)}
+a:focus-visible{outline:3px solid var(--acc);outline-offset:2px;border-radius:4px}
+nav.top{max-width:760px;margin:0 auto;padding:14px 20px 0;font-size:15px}
+nav.top a{text-decoration:none;color:var(--acc);font-weight:500}
+.cover{background:var(--sage);margin:0 -20px;padding:48px 20px 0;display:flex;justify-content:center;border-radius:0 0 4px 4px}
+.arch{width:100%;max-width:440px;background:var(--paper);border-radius:220px 220px 0 0;text-align:center;padding:64px 28px 34px}
+.arch svg{display:block;margin:0 auto}
+.arch .small{letter-spacing:.26em;text-transform:uppercase;font-size:12.5px;color:var(--acc);margin:16px 0 0;font-weight:500}
+.arch h1{font-size:clamp(40px,11vw,60px);line-height:1.03;margin:16px 0 18px;color:var(--deep)}
+.arch .sub{color:var(--soft);margin:0 auto;max-width:22em;font-size:17px;text-wrap:balance}
+.arch .count{font-size:14px;color:var(--soft);margin:20px 0 0}
+.dl{margin:16px 0 0}
+.button{display:inline-block;background:var(--deep);color:#fff;text-decoration:none;padding:11px 22px;border-radius:999px;font-size:15px;font-weight:500}
+.toc h2{font-size:30px;margin:0 0 .4em;text-align:center}
+.badge{display:inline-block;font:500 10.5px/1 "DM Sans",sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#fff;padding:5px 10px;border-radius:999px;vertical-align:middle;white-space:nowrap;background:var(--deep)}
+.badge.meat{background:var(--meat)}.badge.dairy{background:var(--dairy)}.badge.pareve{background:var(--pareve)}
+.toc{padding:34px 0 20px}
+.toc input{border:1px solid var(--line)!important;border-radius:999px!important;padding:12px 18px!important}
+.toc-sec h3{font:500 12.5px "DM Sans",sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--acc);margin:28px 0 6px}
+.toc-sec ul{list-style:none;margin:0;padding:0}
+.toc-sec a{display:flex;align-items:center;gap:14px;padding:9px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink);font-size:17.5px}
+.toc-sec a .t{flex:1}
+.toc-sec img{width:52px;height:52px;object-fit:cover;border-radius:12px;flex:none;background:var(--box)}
+.photo{display:block;width:calc(100% + 40px);max-width:none;height:auto;margin:10px -20px 0;aspect-ratio:3/2;object-fit:cover;background:var(--box)}
+@media(min-width:700px){.photo{width:100%;margin:16px 0 0;border-radius:18px;aspect-ratio:16/9}}
+.recipe{padding-top:22px}
+.kicker,.rtitle,.meta{text-align:center}
+.kicker{margin:0;font-weight:500;letter-spacing:.24em;text-transform:uppercase;font-size:12px;color:var(--acc)}
+.rtitle{font-size:clamp(32px,8vw,46px);margin:.15em 0 .35em;color:var(--deep)}
+.meta{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;align-items:center;font-size:15px;color:var(--soft)}
+.meta b{color:var(--ink);font-weight:700}
+.divline{width:90px;height:3px;border-radius:3px;background:var(--acc);margin:22px auto 6px}
+.cols h3,.box h3{font-size:23px;margin:22px 0 8px}
+.ingredients h4{font:500 12.5px "DM Sans",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--acc);margin:14px 0 4px}
+.ingredients ul{padding-left:1.1em;margin:0}
+.ingredients li{margin:4px 0}
+.ingredients li::marker{color:var(--acc)}
+.directions ol{padding-left:0;margin:0;list-style:none;counter-reset:s}
+.directions li{counter-increment:s;position:relative;padding-left:38px;margin:0 0 12px}
+.directions li::before{content:counter(s);position:absolute;left:0;top:1px;width:26px;height:26px;border-radius:50%;background:var(--box);color:var(--deep);font:700 13px/26px "DM Sans",sans-serif;text-align:center}
+.boxes{display:grid;gap:14px;margin-top:24px}
+.box{border-radius:16px;padding:6px 18px 12px;font-size:15px;background:var(--box)}
+.box h3{font-size:19px;margin:12px 0 6px}
+.box p{margin:6px 0}
+.storage dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:6px 0}
+.storage dt{font-weight:700}.storage dd{margin:0}
+.tip{margin-top:20px;color:var(--soft);background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 16px}
+.tip b{color:var(--deep);margin-right:6px}
+.source{font-size:13px;color:var(--soft);margin-top:18px;text-align:center}
+.pager{display:flex;justify-content:space-between;gap:16px;margin-top:32px;padding-top:16px;border-top:1px solid var(--line);font-size:15px}
+.pager a{text-decoration:none;max-width:48%;color:var(--deep)}
+.pager a:last-child{text-align:right}
+footer{text-align:center;color:var(--soft);font-size:13px;padding:10px 0 30px;letter-spacing:.06em}
+@media(min-width:700px){.cols{display:grid;grid-template-columns:1fr 1.5fr;gap:34px}.boxes{grid-template-columns:1fr 1fr}}
+@media print{nav,.pager,.dl{display:none}body{background:#fff}}
+.toc input{display:block;width:100%;font:inherit;background:#fff;color:var(--ink)}
+.toc input:focus{outline:3px solid var(--acc);outline-offset:2px}
+#none{text-align:center;color:var(--soft)}
+.toc-sec li[hidden],.toc-sec[hidden]{display:none}
+.nophoto{width:52px;height:52px;border-radius:12px;flex:none;background:var(--box)}
