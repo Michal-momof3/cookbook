@@ -158,22 +158,30 @@ def build_pdf():
         return HTML(string=f'<html lang="en"><head><title>{e(TITLE)}</title></head><body>{b}</body></html>', base_url=str(ROOT)).render(
             stylesheets=[css], font_config=fc)
 
-    def block(r, h=None):
+    def block(r, h=None, fit=0, side=""):
         style = f' style="height:{h}in"' if h else ""
         ph = f'<img class="photo"{style} src="img/{r["id"]}.jpg" alt="">' if has_photo(r) else ""
-        return (f'<div class="rblock" id="{r["id"]}">{ph}'
-                + article(r, FLAKE, f' data-sec="{e(r["section"])}"', "h2") + "</div>")
+        cls = f" fit{fit}" if fit else ""
+        art = article(r, FLAKE, f' data-sec="{e(r["section"])}"', "h2")
+        if side:  # photo at the foot of one column instead of across the top
+            end = {"left": '</div><div class="directions">', "right": '</div></div><div class="boxes">'}[side]
+            art, ph = art.replace(end, ph + end, 1), ""
+        return f'<div class="rblock{cls}" id="{r["id"]}">{ph}{art}</div>'
+
+    # Every recipe must fit on one page. Trim the photo first, then tighten
+    # the spacing and text a little at a time (.fit1 to .fit4 in print.css), and for
+    # the longest ones move the photo to the foot of a column.
+    steps = [(None, 0), (1.9, 0), (1.5, 0), (1.5, 1), (1.2, 1), (1.2, 2), (1.0, 2),
+             *((h, fit, side) for h, fit in ((1.5, 1), (1.5, 2), (1.2, 2), (1.2, 3), (1.0, 4)) for side in ("left", "right"))]
 
     def fitted(r):
-        """Trim the photo when that keeps the recipe on fewer pages."""
-        full = block(r)
-        n = len(doc(full).pages)
-        if n > 1 and has_photo(r):
-            for h in (1.9, 1.5):
-                b = block(r, h)
-                if len(doc(b).pages) < n:
-                    return b
-        return full
+        for step in steps:
+            b = block(r, *step)
+            if len(doc(b).pages) == 1:
+                if step[1]:
+                    print(f"  tightened {step}: {r['title']}")
+                return b
+        raise SystemExit(f"{r['title']} does not fit on one PDF page: shorten it or add a tighter step")
 
     toc = body = ""
     for s, rs in ordered():

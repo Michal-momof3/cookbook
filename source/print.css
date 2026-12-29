@@ -57,3 +57,24 @@ a{color:inherit;text-decoration:none}
 .tip{margin-top:10pt;color:var(--soft);font-size:9.6pt;break-inside:avoid;border:0.7pt solid var(--line);border-radius:8pt;padding:5pt 9pt}
 .tip b{color:var(--deep);margin-right:4pt}
 .source{font-size:8.5pt;color:var(--soft);margin-top:8pt;text-align:center}
+/* Tighter steps for long recipes, so each one stays on a single page (see build.py) */
+@page tight{margin:0.5in 0.65in 0.55in}
+.fit1,.fit2,.fit3,.fit4{page:tight}
+.fit1 .photo,.fit2 .photo,.fit3 .photo,.fit4 .photo{margin-bottom:7pt}
+.fit1 .divline,.fit2 .divline,.fit3 .divline,.fit4 .divline{margin-top:6pt}
+.fit1 .cols h3,.fit2 .cols h3,.fit3 .cols h3,.fit4 .cols h3{margin:4pt 0 3pt}
+.fit1 li,.fit2 li,.fit3 li,.fit4 li{line-height:1.35}
+.fit1 .directions li,.fit2 .directions li,.fit3 .directions li,.fit4 .directions li{margin-bottom:4pt}
+.fit1 .ingredients li,.fit2 .ingredients li,.fit3 .ingredients li,.fit4 .ingredients li{margin:1.5pt 0}
+.fit1 .ingredients h4,.fit2 .ingredients h4,.fit3 .ingredients h4,.fit4 .ingredients h4{margin-top:5pt}
+.fit1 .boxes,.fit2 .boxes,.fit3 .boxes,.fit4 .boxes,.fit1 .tip,.fit2 .tip,.fit3 .tip,.fit4 .tip{margin-top:6pt}
+.fit1 .box,.fit2 .box,.fit3 .box,.fit4 .box{line-height:1.35;font-size:9pt}
+.fit1 .source,.fit2 .source,.fit3 .source,.fit4 .source{margin-top:4pt}
+.fit2 .recipe{font-size:9.4pt}
+.fit3 .recipe{font-size:9.1pt}.fit3 .box,.fit3 .tip{font-size:8.8pt}
+.fit4 .recipe{font-size:8.8pt}.fit4 .box,.fit4 .tip{font-size:8.5pt}
+.fit1 .ingredients,.fit2 .ingredients,.fit3 .ingredients,.fit4 .ingredients{flex-basis:32%}
+.fit1 .storage dl,.fit2 .storage dl,.fit3 .storage dl,.fit4 .storage dl{display:grid;grid-template-columns:50pt 1fr;gap:2pt 4pt}
+.fit1 .storage dt,.fit2 .storage dt,.fit3 .storage dt,.fit4 .storage dt,.fit1 .storage dd,.fit2 .storage dd,.fit3 .storage dd,.fit4 .storage dd{margin:0}
+.fit1 .freezer,.fit2 .freezer,.fit3 .freezer,.fit4 .freezer{flex:1.7}
+.ingredients .photo,.directions .photo{margin:10pt 0 0!important}
