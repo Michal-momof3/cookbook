@@ -171,8 +171,9 @@ def build_pdf():
     # Every recipe must fit on one page. Trim the photo first, then tighten
     # the spacing and text a little at a time (.fit1 to .fit4 in print.css), and for
     # the longest ones move the photo to the foot of a column.
-    steps = [(None, 0), (1.9, 0), (1.5, 0), (1.5, 1), (1.2, 1), (1.2, 2), (1.0, 2),
-             *((h, fit, side) for h, fit in ((1.5, 1), (1.5, 2), (1.2, 2), (1.2, 3), (1.0, 4)) for side in ("left", "right"))]
+    steps = [(None, 0), (1.9, 0), (None, 1), (1.9, 1), (1.5, 1),
+             *((h, fit, side) for h, fit in ((1.5, 1), (1.5, 2), (1.2, 2), (1.2, 3), (1.0, 4)) for side in ("left", "right")),
+             (1.2, 2), (1.2, 3)]
 
     def fitted(r):
         for step in steps:
